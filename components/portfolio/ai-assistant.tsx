@@ -69,7 +69,7 @@ export function AiAssistant() {
   return (
     <section id="assistant" className="relative mx-auto max-w-6xl px-4 py-24 md:px-6">
       <SectionHeading
-        index="06"
+        index="07"
         label="Neural Interface"
         title="Ask my AI assistant"
         description="A simulated assistant trained on my background. Curious recruiters and collaborators can interrogate my profile in natural language."

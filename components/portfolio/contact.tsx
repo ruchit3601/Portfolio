@@ -33,7 +33,7 @@ export function Contact() {
   return (
     <section id="contact" className="relative mx-auto max-w-6xl px-4 py-24 md:px-6">
       <SectionHeading
-        index="07"
+        index="08"
         label="Establish Connection"
         title="Let's build something"
         description="Whether you're hiring, collaborating, or just curious — open a channel. I read every message."
