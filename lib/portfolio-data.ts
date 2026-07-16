@@ -10,7 +10,7 @@ export const profile = {
   availability: "Open to opportunities",
   currentFocus: "Applied AI & Cloud-native full-stack systems",
   interests: ["Competitive Programming", "Distributed Systems", "LLM tooling", "Open Source"],
-  experienceYears: "3+",
+  experienceYears: "2+",
   links: {
     github: "https://github.com/ruchit3601",
     linkedin: "https://www.linkedin.com/in/ruchit-chudasama-040070211/",
@@ -232,6 +232,36 @@ export interface Experience {
 
 export const experiences: Experience[] = [
   {
+  title: "Full Stack Developer",
+  company: "Dodge Data & Analytics",
+  period: "May 2025 – Feb 2026",
+  location: "Remote",
+  type: "Full-time",
+  responsibilities: [
+    "Developed and maintained responsive React.js components and Spring Boot/Node.js REST APIs for The Blue Book platform",
+    "Built scalable backend features, optimized database queries, and integrated cloud services to improve application performance",
+    "Collaborated with cross-functional teams using Agile methodologies to deliver new features, resolve production issues, and enhance user experience",
+  ],
+  technologies: [
+    "React.js",
+    "Spring Boot",
+    "Node.js",
+    "Java",
+    "JavaScript",
+    "MySQL",
+    "MongoDB",
+    "AWS",
+    "Azure",
+    "Git",
+    "REST APIs"
+  ],
+  achievements: [
+    "Enhanced application performance through API and database optimizations, improving response times and system reliability",
+    "Delivered multiple production-ready features and bug fixes for The Blue Book platform while following CI/CD and Agile best practices",
+  ],
+  impact: "Contributed to the continuous development and modernization of The Blue Book, improving performance, maintainability, and user experience for commercial construction professionals.",
+},
+  {
     title: "Software Developer Intern",
     company: "SilverThread Solutions",
     period: "Jan 2025 – Apr 2025",
@@ -300,7 +330,7 @@ export const education: Education[] = [
   {
     degree: "Postgraduate Diploma — Full Stack Software Development",
     institution: "Lambton College, Toronto",
-    period: "2024 – 2025",
+    period: "Jan 2024 – Nov 2025",
     cgpa: "3.6",
     location: "Toronto, Canada",
     highlights: [
@@ -312,7 +342,7 @@ export const education: Education[] = [
   {
     degree: "Bachelor of Engineering — Computer Engineering",
     institution: "Gujarat Technological University, India",
-    period: "2020 – 2023",
+    period: "June 2020 – June 2023",
     cgpa: "8.9",
     location: "Gujarat, India",
     highlights: [
